@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.title h1 {
+  font-size: 38px;
+}
+
+.mode button {
+  margin: 5px;
+  padding: 8px 15px;
+  background: #3b82f6;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.mode button:hover {
+  background: #2563eb;
+}
+
+.score h2 {
+  font-size: 32px;
+}
+
+.buttons button {
+  margin: 10px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #22c55e;
+  color: white;
+  font-size: 16px;
+}
+
+.buttons button:hover {
+  background: #16a34a;
+}
+
+.buttons button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+.reset button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #ef4444;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+}
+
+.reset button:hover {
+  background: #dc2626;
+}
+
+.history {
+  margin-top: 30px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.history-item {
+  background: #1e293b;
+  margin: 5px auto;
+  padding: 8px;
+  width: 60%;
+  border-radius: 6px;
+}
